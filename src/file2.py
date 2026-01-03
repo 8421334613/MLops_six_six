@@ -8,9 +8,10 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 import dagshub
-dagshub.init(repo_owner='vikashdasXXX', repo_name='YT-MLOPS-Experiments-with-MLFlow', mlflow=True)
 
-mlflow.set_tracking_uri("https://dagshub.com/vikashdas770/")
+dagshub.init(repo_owner='8421334613', repo_name='MLflow_6', mlflow=True)
+
+mlflow.set_tracking_uri("https://dagshub.com/8421334613/MLflow_6.mlflow")
 
 # Load Wine dataset
 wine = load_wine()

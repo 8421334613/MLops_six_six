@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Personal/Desktop/YouTube-MLOps-Series/YT-MLOPS-Experiments-with-MLFlow/mlruns/310046398128249825/1577440ff67d43e69f38d248120df27a/artifacts
+end_time: 1767436226518
+entry_point_name: ''
+experiment_id: '310046398128249825'
+lifecycle_stage: active
+run_id: 1577440ff67d43e69f38d248120df27a
+run_name: run_2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1767436226335
+status: 3
+tags: []
+user_id: sakha

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Personal/Desktop/YouTube-MLOps-Series/YT-MLOPS-Experiments-with-MLFlow/mlruns/310046398128249825/ec3b4075d17944d5ba6ad91c0dd384cf/artifacts
+end_time: 1767436726632
+entry_point_name: ''
+experiment_id: '310046398128249825'
+lifecycle_stage: active
+run_id: ec3b4075d17944d5ba6ad91c0dd384cf
+run_name: bittersweet-mink-96
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1767436709368
+status: 4
+tags: []
+user_id: sakha

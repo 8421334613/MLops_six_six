@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Personal/Desktop/YouTube-MLOps-Series/YT-MLOPS-Experiments-with-MLFlow/mlruns/310046398128249825/fca1db3ac80f48559aefc861bd1c9dfe/artifacts
+end_time: 1767436726247
+entry_point_name: ''
+experiment_id: '310046398128249825'
+lifecycle_stage: active
+run_id: fca1db3ac80f48559aefc861bd1c9dfe
+run_name: placid-gnat-324
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1767436726157
+status: 3
+tags: []
+user_id: sakha

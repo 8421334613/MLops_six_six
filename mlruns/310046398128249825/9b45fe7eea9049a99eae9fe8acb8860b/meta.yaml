@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Personal/Desktop/YouTube-MLOps-Series/YT-MLOPS-Experiments-with-MLFlow/mlruns/310046398128249825/9b45fe7eea9049a99eae9fe8acb8860b/artifacts
+end_time: 1767436450950
+entry_point_name: ''
+experiment_id: '310046398128249825'
+lifecycle_stage: active
+run_id: 9b45fe7eea9049a99eae9fe8acb8860b
+run_name: omniscient-duck-111
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1767436450770
+status: 3
+tags: []
+user_id: sakha

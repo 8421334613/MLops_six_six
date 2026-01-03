@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Personal/Desktop/YouTube-MLOps-Series/YT-MLOPS-Experiments-with-MLFlow/mlruns/310046398128249825/models/m-7fbedea022c9458480e13da62510b2c2/artifacts
+creation_timestamp: 1767436453907
+experiment_id: '310046398128249825'
+last_updated_timestamp: 1767436468726
+model_id: m-7fbedea022c9458480e13da62510b2c2
+model_type: null
+name: random_forest_model
+source_run_id: 8dc5de4b50df4edd923950eb87a6846e
+status: 3
+status_message: null

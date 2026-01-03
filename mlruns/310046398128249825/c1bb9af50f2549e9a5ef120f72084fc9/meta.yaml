@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Personal/Desktop/YouTube-MLOps-Series/YT-MLOPS-Experiments-with-MLFlow/mlruns/310046398128249825/c1bb9af50f2549e9a5ef120f72084fc9/artifacts
+end_time: 1767435654399
+entry_point_name: ''
+experiment_id: '310046398128249825'
+lifecycle_stage: active
+run_id: c1bb9af50f2549e9a5ef120f72084fc9
+run_name: nimble-doe-154
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1767435652852
+status: 3
+tags: []
+user_id: sakha

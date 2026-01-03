@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Personal/Desktop/YouTube-MLOps-Series/YT-MLOPS-Experiments-with-MLFlow/mlruns/310046398128249825/8dc5de4b50df4edd923950eb87a6846e/artifacts
+end_time: 1767436468755
+entry_point_name: ''
+experiment_id: '310046398128249825'
+lifecycle_stage: active
+run_id: 8dc5de4b50df4edd923950eb87a6846e
+run_name: RF-GridSearch
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1767436425341
+status: 4
+tags: []
+user_id: sakha

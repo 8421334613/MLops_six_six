@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/119094466799099402/29f0195e6a4e4ec98693ce85a8744645/artifacts
+end_time: 1767433376511
+entry_point_name: ''
+experiment_id: '119094466799099402'
+lifecycle_stage: active
+run_id: 29f0195e6a4e4ec98693ce85a8744645
+run_name: righteous-bug-983
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1767433349076
+status: 3
+tags: []
+user_id: sakha

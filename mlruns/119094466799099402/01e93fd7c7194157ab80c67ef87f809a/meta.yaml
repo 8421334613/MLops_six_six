@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/119094466799099402/01e93fd7c7194157ab80c67ef87f809a/artifacts
+end_time: 1767422192474
+entry_point_name: ''
+experiment_id: '119094466799099402'
+lifecycle_stage: active
+run_id: 01e93fd7c7194157ab80c67ef87f809a
+run_name: angry-boar-736
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1767422170907
+status: 3
+tags: []
+user_id: sakha
